@@ -2,31 +2,31 @@
   "id": "crypto",
   "title": "Crypto tape",
   "source": "CoinGecko",
-  "fetchedAt": "2026-12-04T08:10:19.775Z",
+  "fetchedAt": "2026-12-04T16:59:44.776Z",
   "metrics": [
     {
       "label": "Bitcoin",
-      "value": "$50,548",
-      "hint": "-9.89% 24h",
+      "value": "$50,779",
+      "hint": "-6.09% 24h",
       "trend": "down"
     },
     {
       "label": "Ether",
-      "value": "$1,543",
-      "hint": "-2.19% 24h",
+      "value": "$1,558",
+      "hint": "-3.53% 24h",
       "trend": "down"
     },
     {
       "label": "Solana",
-      "value": "$66.74",
-      "hint": "-0.12% 24h",
+      "value": "$64.42",
+      "hint": "-5.93% 24h",
       "trend": "down"
     }
   ],
   "series": [
-    -9.890216463891404,
-    -2.192709516509917,
-    -0.12117983072677849
+    -6.085713604422443,
+    -3.5260330199585797,
+    -5.932852847992287
   ],
   "seriesLabel": "24h change (%) — BTC, ETH, SOL"
 }
