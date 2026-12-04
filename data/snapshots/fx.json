@@ -2,7 +2,7 @@
   "id": "fx",
   "title": "Dollar board",
   "source": "ExchangeRate-API",
-  "fetchedAt": "2026-12-04T16:59:44.776Z",
+  "fetchedAt": "2026-12-04T23:47:07.009Z",
   "metrics": [
     {
       "label": "USD → NGN",
