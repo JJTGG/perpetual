@@ -2,52 +2,46 @@
   "id": "quakes",
   "title": "Earth tremors",
   "source": "USGS",
-  "fetchedAt": "2026-12-13T03:06:40.106Z",
+  "fetchedAt": "2026-12-13T17:39:05.754Z",
   "metrics": [
     {
       "label": "M2.5+ in 24h",
-      "value": "54"
+      "value": "48"
     },
     {
       "label": "Strongest",
-      "value": "M5.4",
-      "hint": "199 km NW of Tobelo, Indonesia"
+      "value": "M5.3",
+      "hint": "south of the Fiji Islands"
     }
   ],
   "series": [
-    2,
-    0,
-    0,
+    4,
     2,
     1,
+    1,
+    3,
+    2,
+    3,
+    2,
+    2,
+    0,
+    3,
+    1,
+    4,
+    2,
+    2,
     5,
-    3,
+    2,
+    1,
+    1,
+    4,
     0,
-    3,
-    1,
-    5,
-    4,
-    4,
-    4,
-    3,
-    2,
-    2,
-    1,
-    3,
-    2,
-    1,
-    4,
-    2,
-    0
+    0,
+    0,
+    3
   ],
   "seriesLabel": "Events per hour, last 24h",
   "items": [
-    {
-      "title": "199 km NW of Tobelo, Indonesia",
-      "meta": "M5.4",
-      "href": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua",
-      "weight": 5.4
-    },
     {
       "title": "south of the Fiji Islands",
       "meta": "M5.3",
@@ -55,16 +49,16 @@
       "weight": 5.3
     },
     {
-      "title": "129 km ENE of Mocímboa, Mozambique",
-      "meta": "M5.2",
-      "href": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u9",
-      "weight": 5.2
+      "title": "15 km SW of Lata, Solomon Islands",
+      "meta": "M5.1",
+      "href": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5za",
+      "weight": 5.1
     },
     {
-      "title": "Reykjanes Ridge",
-      "meta": "M5.1",
-      "href": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ur",
-      "weight": 5.1
+      "title": "212 km ESE of Yigo Village, Guam",
+      "meta": "M5",
+      "href": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5zg",
+      "weight": 5
     },
     {
       "title": "Mariana Islands region",
@@ -76,6 +70,12 @@
       "title": "28 km SSW of Mendi, Papua New Guinea",
       "meta": "M4.9",
       "href": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xn",
+      "weight": 4.9
+    },
+    {
+      "title": "41 km WSW of Panguna, Papua New Guinea",
+      "meta": "M4.9",
+      "href": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wj",
       "weight": 4.9
     }
   ]
