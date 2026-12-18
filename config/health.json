@@ -1,9 +1,4 @@
 {
-  "quarantined": {
-    "weather": {
-      "since": "2026-12-17T23:05:11.240Z",
-      "reason": "weather: HTTP 429"
-    }
-  },
-  "updatedAt": "2026-12-17T23:05:11.240Z"
+  "quarantined": {},
+  "updatedAt": "2026-12-18T02:18:32.337Z"
 }
