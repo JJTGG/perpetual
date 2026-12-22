@@ -2,15 +2,15 @@
   "id": "fx",
   "title": "Dollar board",
   "source": "ExchangeRate-API",
-  "fetchedAt": "2026-12-21T18:37:30.850Z",
+  "fetchedAt": "2026-12-22T01:00:24.848Z",
   "metrics": [
     {
       "label": "USD → NGN",
-      "value": "1,384.26"
+      "value": "1,387.06"
     },
     {
       "label": "USD → GHS",
-      "value": "11.9"
+      "value": "12.06"
     },
     {
       "label": "USD → KES",
@@ -20,28 +20,28 @@
   "items": [
     {
       "title": "1 USD in NGN",
-      "meta": "1,384.2588"
+      "meta": "1,387.058"
     },
     {
       "title": "1 USD in GHS",
-      "meta": "11.9035"
+      "meta": "12.06"
     },
     {
       "title": "1 USD in KES",
-      "meta": "130.3778"
+      "meta": "130.3784"
     },
     {
       "title": "1 USD in ZAR",
-      "meta": "17.7455"
+      "meta": "17.7267"
     },
     {
       "title": "1 USD in EUR",
-      "meta": "0.9361"
+      "meta": "0.9346"
     },
     {
       "title": "1 USD in GBP",
-      "meta": "0.7823"
+      "meta": "0.7825"
     }
   ],
-  "seriesLabel": "Rates published Mon, 21 Dec 2026 00:02:31 +0000"
+  "seriesLabel": "Rates published Tue, 22 Dec 2026 00:02:31 +0000"
 }
