@@ -1,9 +1,4 @@
 {
-  "quarantined": {
-    "weather": {
-      "since": "2026-12-23T01:08:43.167Z",
-      "reason": "TimeoutError"
-    }
-  },
-  "updatedAt": "2026-12-23T01:08:43.167Z"
+  "quarantined": {},
+  "updatedAt": "2026-12-23T07:14:18.711Z"
 }
