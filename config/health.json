@@ -1,13 +1,4 @@
 {
-  "quarantined": {
-    "weather": {
-      "since": "2026-12-23T14:57:11.551Z",
-      "reason": "The operation was aborted due to timeout"
-    },
-    "crypto": {
-      "since": "2026-12-23T14:57:11.551Z",
-      "reason": "HTTP 429"
-    }
-  },
-  "updatedAt": "2026-12-23T14:57:11.551Z"
+  "quarantined": {},
+  "updatedAt": "2026-12-23T20:28:39.518Z"
 }
