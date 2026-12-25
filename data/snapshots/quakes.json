@@ -2,11 +2,11 @@
   "id": "quakes",
   "title": "Earth tremors",
   "source": "USGS",
-  "fetchedAt": "2026-12-24T20:15:52.391Z",
+  "fetchedAt": "2026-12-25T00:32:11.900Z",
   "metrics": [
     {
       "label": "M2.5+ in 24h",
-      "value": "45"
+      "value": "39"
     },
     {
       "label": "Strongest",
@@ -15,30 +15,30 @@
     }
   ],
   "series": [
+    4,
+    4,
     3,
     1,
-    2,
-    0,
-    4,
+    1,
+    1,
     4,
     3,
-    2,
-    0,
-    2,
-    3,
-    4,
     1,
     0,
     0,
     0,
     2,
+    2,
+    5,
+    2,
+    2,
     1,
-    4,
-    3,
-    3,
+    2,
+    0,
+    0,
+    0,
     1,
-    1,
-    1
+    0
   ],
   "seriesLabel": "Events per hour, last 24h",
   "items": [
