@@ -1,5 +1,13 @@
 # Perpetual
 
+> **Ongoing experiment:** screenshot is a point-in-time view of the deployed dashboard. Themes, feed health and data change over time; the scheduled repair workflow is not a guarantee of uninterrupted operation.
+
+[Live project](https://perpetual-two.vercel.app)
+
+![perpetual public interface](docs/portfolio/perpetual-portfolio-2026-12-29.jpg)
+
+*Public interface captured 29 December 2026.*
+
 A Next.js + TypeScript dashboard that is never finished. It pulls live public data, tests itself on every update, repairs itself when something breaks, and keeps changing how it looks.
 
 ## What runs, and when
