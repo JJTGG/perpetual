@@ -2,20 +2,20 @@
   "id": "weather",
   "title": "Lagos sky",
   "source": "Open-Meteo",
-  "fetchedAt": "2026-12-29T11:41:33.033Z",
+  "fetchedAt": "2026-12-29T19:10:24.433Z",
   "metrics": [
     {
       "label": "Temperature",
-      "value": "30.9°C",
-      "hint": "Light drizzle"
+      "value": "28.5°C",
+      "hint": "Mainly clear"
     },
     {
       "label": "Humidity",
-      "value": "70%"
+      "value": "86%"
     },
     {
       "label": "Wind",
-      "value": "6.6 km/h"
+      "value": "11.1 km/h"
     }
   ],
   "series": [
@@ -26,23 +26,23 @@
     28.2,
     28,
     28,
-    27.7,
-    28.2,
-    29,
-    29.9,
-    30.6,
+    27.5,
+    27.4,
+    28,
+    29.1,
+    30.2,
     30.8,
-    30.9,
-    30.9,
-    28.7,
-    29.9,
-    29.3,
-    28.8,
+    32.5,
+    32.3,
+    31.1,
+    29.8,
+    29.5,
+    29,
+    28.6,
     28.5,
-    28.4,
-    28.4,
-    28.3,
-    28.1
+    28.5,
+    28.5,
+    28.4
   ],
   "seriesLabel": "Hourly temperature today (°C)"
 }
